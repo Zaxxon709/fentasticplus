@@ -1,3 +1,7 @@
+Version 100.0.36a
+- Fix missing search history
+- Added search history directly to the search keyboard dialog for quicker access to previous searches
+
 Version 100.0.36
 - Added one-click preset switching from the top bar
 - Renamed Pre-configurations to Presets throughout the skin
