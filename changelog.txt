@@ -1,3 +1,27 @@
+Version 100.0.37
+- Introduced a new Confluence Mod Look &amp; Feel, inspired by the classic Kodi Confluence skin
+- Added a new Icons only main menu layout
+- Added the option to display the main menu panel across other Look &amp; Feel styles
+- Added an optional setting to disable logo coloring
+- Added a 'None' option when selecting home logos, home backgrounds, skin backgrounds and Search Results backgrounds
+- Reorganized skin settings and moved skin colors to Look &amp; Feel
+- Introduced Tabbed Widgets with customizable tab ordering
+- Added top bar menu reordering
+- Added Move to Top and Move to Bottom options for reordering main menu items, widgets and tabs
+- Added the ability to enable or disable individual menu items, widgets, tabs, submenus and shortcuts without deleting their configurations
+- Standardized management dialog naming, options and reordering functionality
+- Added three independent rating display settings, allowing users to customize ratings for the Info Panel, Widget Labels, and Media Items
+- Added MDBList ratings to Poster, Poster Large, Shift and Fanart views
+- Improved view type ordering, ratings alignment and spacing
+- Added three touch-scrolling methods for Home and Search Results: Vertical Swipe Strip, Arrow Buttons and Scrollbar
+- Improved vertical widget scrolling and overall touchscreen navigation
+- Improved horizontal touch scrolling in the Poster Large view
+- Refined Search Results panel positioning and spacing in touch mode
+- Introduced a selection of animated themes, available across all Look &amp; Feel styles
+- Corrected missing, outdated and inconsistent translations throughout languages
+- Updated the FENtastic Plus Setup Guide to reflect the latest features, settings, layouts and configuration options
+- Implemented additional bug fixes, refined navigation and skin settings, and improved visual consistency and overall stability
+
 Version 100.0.36a
 - Fix missing search history
 - Added search history directly to the search keyboard dialog for quicker access to previous searches
