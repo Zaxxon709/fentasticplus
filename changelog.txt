@@ -1,3 +1,16 @@
+Version 100.0.37a
+- Added new menu bar styles and opacity settings for Confluence Mod
+- Added new logos for the Icons Only menu layout
+- Standardized icon scaling across the Main Menu, Top Bar and Confluence Mod Floor Menu
+- Added new view types for Programs and video add-on menus
+- Added authorization, cache-clearing and search shortcuts, along with featured presets for the Seren and Prism add-ons
+- Updated all existing featured presets with improved widget layouts and submenu shortcuts
+- Improved tabbed widget handling to prevent empty tabs from blocking other tabs from loading
+- Added automatic detection of referenced add-ons in backups to inform users of required add-ons when restoring a backup
+- Updated MDBList API endpoints and rating source identifiers, with automatic fallback between TMDb and IMDb ID lookups
+- Fixed label alignment issues in LandscapeInfo and BigLandscapeInfo widgets
+- Implemented additional bug fixes, navigation improvements and skin settings refinements
+
 Version 100.0.37
 - Introduced a new Confluence Mod Look &amp; Feel, inspired by the classic Kodi Confluence skin
 - Added a new Icons only main menu layout
